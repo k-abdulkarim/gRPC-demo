@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+option csharp_namespace = "BlazorApp.GrpcService";
+
+package Employees;
+
+message getEmployeesRequest {
+// empty
+}
+
+message employee {
+int32 Id = 1;
+string FirstName = 2;
+string LastName = 3;
+string Email = 4;
+string JobTitle = 5;
+int32 Salary = 6;
+}
+
+message getEmployeesResponse{
+repeated employee employees = 1;
+}
+
+service EmployeesService {
+rpc getEmployees(getEmployeesRequest) returns (getEmployeesResponse);
+}

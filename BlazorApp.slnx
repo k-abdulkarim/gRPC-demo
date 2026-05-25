@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="BlazorApp.GrpcService.Client/BlazorApp.GrpcService.Client.csproj" Id="08a8066d-ee40-4a2f-a5dd-29637ca4370a" />
+  <Project Path="BlazorApp.GrpcService/BlazorApp.GrpcService.csproj" />
+  <Project Path="BlazorApp.Infrasturcture/BlazorApp.Infrasturcture.csproj" />
+  <Project Path="BlazorApp.Repositories/BlazorApp.Repositories.csproj" Id="7b7858bf-8b7a-43b6-9dbf-607e4a4bd5c6" />
+  <Project Path="BlazorApp.Shared/BlazorApp.Shared.csproj" Id="cee6c233-8028-41c4-b259-28169bdf1222" />
+  <Project Path="BlazorApp/BlazorApp.Client/BlazorApp.Client.csproj" />
+  <Project Path="BlazorApp/BlazorApp/BlazorApp.csproj" />
+</Solution>

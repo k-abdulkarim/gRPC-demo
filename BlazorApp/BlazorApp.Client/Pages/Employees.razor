@@ -1,0 +1,53 @@
+﻿@page "/employees"
+@using BlazorApp.GrpcService.Client.Services
+@using BlazorApp.Shared;
+
+@inject IEmployeesClientService service
+
+<PageTitle>Employees</PageTitle>
+
+<h1>Employees</h1>
+
+<p>This component demonstrates showing data.</p>
+
+@if (employees == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Full Name</th>
+                <th>Job Title</th>
+                <th>Salary</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var employee in employees)
+            {
+                <tr>
+                    <td>@employee.Id</td>
+                    <td>@employee.FullName</td>
+                    <td>@employee.JobTitle</td>
+                    <td>@employee.Salary</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+
+    private List<EmployeeViewModel>? employees;
+
+    protected override async Task OnInitializedAsync()
+    {
+        employees = await service.GetEmployeesAsync();
+    }
+
+   
+
+}
